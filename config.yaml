@@ -1,0 +1,22 @@
+organization: Granjur Technologies
+repos:
+  - name: alm-checkout
+    path: /repos/alm-checkout
+    platform: github
+
+  - name: central-utils-0x1
+    path: /repos/central-utils-0x1
+    platform: github
+
+email:
+  smtp_server: smtp.gmail.com
+  smtp_port: 587
+  sender: reports@company.com
+  password: YOUR_APP_PASSWORD
+  recipients:
+    - ceo@company.com
+    - engineering@company.com
+
+ai:
+  enabled: true
+  model: gpt-4o-mini

@@ -1,0 +1,9 @@
+gitpython
+pandas
+jinja2
+typer
+rich
+markdown
+weasyprint
+openai
+pyyaml

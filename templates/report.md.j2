@@ -1,0 +1,20 @@
+# Engineering Activity Report
+
+**Period:** {{ start }} – {{ end }}
+
+## Overview
+- Total Commits: {{ overview.total_commits }}
+- Features: {{ overview.features }}
+- Bugs: {{ overview.bugs }}
+- Infrastructure: {{ overview.infra }}
+
+## Executive Dashboard
+{% for dev, data in developers.items() %}
+### {{ dev }}
+- Commits: {{ data.commits }}
+- Avg Msg Score: {{ data.avg_msg_score }}/10
+- Repositories: {{ data.repos | join(", ") }}
+{% if data.ai_summary %}
+**Summary:** {{ data.ai_summary }}
+{% endif %}
+{% endfor %}
