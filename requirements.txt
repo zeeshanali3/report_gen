@@ -7,3 +7,11 @@ markdown
 weasyprint
 openai
 pyyaml
+
+
+# sudo apt update
+# sudo apt install -y python3-pip python3-dev libcairo2 \
+#     libpango-1.0-0 libpangocairo-1.0-0 \
+#     libgdk-pixbuf2.0-0 libffi-dev shared-mime-info
+
+# pip3 install -r requirements.txt
